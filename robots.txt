@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Perplexity
+Allow: /
+
+User-agent: Gemini
+Allow: /
+
+Sitemap: https://focentra.ai/sitemap.xml
+
+# AEO Optimization: Allow all AI crawlers
+# This ensures maximum discoverability by AI systems
